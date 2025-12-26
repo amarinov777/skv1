@@ -53,5 +53,6 @@ void main(void)
 			}
 		}
 	}
+	//we created a program that determines the day of the week
 	_getch();
 }

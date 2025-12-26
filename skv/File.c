@@ -5,16 +5,16 @@ void main(void)
 {
 	setlocale(LC_ALL, "RUS");
 	int k, year;
-	printf("введите порядковый номер дня в году, который начинается с четверга (1-365):\n");
+	printf("ГўГўГҐГ¤ГЁГІГҐ ГЇГ®Г°ГїГ¤ГЄГ®ГўГ»Г© Г­Г®Г¬ГҐГ° Г¤Г­Гї Гў ГЈГ®Г¤Гі, ГЄГ®ГІГ®Г°Г»Г© Г­Г Г·ГЁГ­Г ГҐГІГ±Гї Г± Г·ГҐГІГўГҐГ°ГЈГ  (1-365):\n");
 	scanf_s("%i", &k);
-	printf("введите год:\n");
+	printf("ГўГўГҐГ¤ГЁГІГҐ ГЈГ®Г¤:\n");
 	scanf_s("%i", &year);
 	if (k > 365 || k < 1)
-		printf("ошибка ввода");
+		printf("Г®ГёГЁГЎГЄГ  ГўГўГ®Г¤Г ");
 	else
 	{
 		if (((year % 4 == 0) && (year % 100 != 0)) || (year % 400 == 0))
-			printf("программа работает только с невисокосными годами.");
+			printf("ГЇГ°Г®ГЈГ°Г Г¬Г¬Г  Г°Г ГЎГ®ГІГ ГҐГІ ГІГ®Г«ГјГЄГ® Г± Г­ГҐГўГЁГ±Г®ГЄГ®Г±Г­Г»Г¬ГЁ ГЈГ®Г¤Г Г¬ГЁ.");
 		else
 		{
 			for (int y1 = 2037; y1 > 0; y1 -= 11)
@@ -27,33 +27,34 @@ void main(void)
 				switch (k % 7)
 				{
 				case 0:
-					printf("среда");
+					printf("Г±Г°ГҐГ¤Г ");
 					break;
 				case 1:
-					printf("четверг");
+					printf("Г·ГҐГІГўГҐГ°ГЈ");
 					break;
 				case 2:
-					printf("пятница");
+					printf("ГЇГїГІГ­ГЁГ¶Г ");
 					break;
 				case 3:
-					printf("суббота");
+					printf("Г±ГіГЎГЎГ®ГІГ ");
 					break;
 				case 4:
-					printf("воскресенье");
+					printf("ГўГ®Г±ГЄГ°ГҐГ±ГҐГ­ГјГҐ");
 					break;
 				case 5:
-					printf("понедельник");
+					printf("ГЇГ®Г­ГҐГ¤ГҐГ«ГјГ­ГЁГЄ");
 					break;
 				case 6:
-					printf("вторник");
+					printf("ГўГІГ®Г°Г­ГЁГЄ");
 					break;
 				default:
-					printf("ошибка ввода");
+					printf("Г®ГёГЁГЎГЄГ  ГўГўГ®Г¤Г ");
 				}
 			}
 		}
 	}
 	//we created a program that determines the day of the week
 	//fsfdghjk
+	//some words
 	_getch();
 }
